@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#101214" />
+  <title>COURTSIDE</title>
+</head>
+<body>
+  <main id="app">
+    <header id="hud">
+      <div class="brand">COURTSIDE <span>PRE-ALPHA</span></div>
+      <div id="score">YOU <b id="points">0</b> — <b>0</b> CPU</div>
+      <div id="status">Loading court…</div>
+    </header>
+    <div id="shot-meter" class="hidden"><div id="meter-fill"></div><span>SHOT POWER</span></div>
+    <div id="help">WASD / ARROWS MOVE · E PICK UP · HOLD SPACE, RELEASE TO SHOOT</div>
+    <div id="mobile-controls">
+      <div id="stick-area"><div id="stick"></div></div>
+      <div class="mobile-actions"><button id="pickup">PICK UP</button><button id="shoot">HOLD TO SHOOT</button></div>
+    </div>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
