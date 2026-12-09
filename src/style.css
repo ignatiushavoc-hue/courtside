@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+html,body,#app{margin:0;width:100%;height:100%;overflow:hidden;background:#101214;color:#f4f4f1;font-family:Arial,Helvetica,sans-serif}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+#hud{position:fixed;z-index:2;top:0;left:0;right:0;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;pointer-events:none;background:linear-gradient(#101214d9,transparent)}
+.brand{font-size:15px;font-weight:900;letter-spacing:2px}.brand span{font-size:9px;color:#b6b8b0;margin-left:8px;letter-spacing:1px}
+#score{font-size:13px;letter-spacing:1px;color:#c8c9c2}#score b{font-size:20px;color:#fff;margin:0 5px}
+#status{font-size:12px;color:#d7d8d0;text-align:right}
+#help{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:1px;color:#d4d5cd;background:#111a;padding:10px 14px;border:1px solid #ffffff20;border-radius:4px;white-space:nowrap}
+#shot-meter{position:fixed;bottom:58px;left:50%;transform:translateX(-50%);width:min(260px,65vw);height:24px;border:1px solid #ffffff9c;background:#101214b8;z-index:3}
+#shot-meter span{position:absolute;inset:0;text-align:center;font-size:9px;line-height:22px;font-weight:bold;letter-spacing:2px;text-shadow:0 1px 3px #000}
+#meter-fill{height:100%;width:0;background:linear-gradient(90deg,#d7c47a,#f4f0d5)}
+.hidden{display:none!important}
+#mobile-controls{display:none;position:fixed;inset:auto 0 25px;padding:0 22px;justify-content:space-between;align-items:end;z-index:4;pointer-events:none}
+#stick-area{width:116px;height:116px;border:1px solid #ffffff66;background:#1118;border-radius:50%;position:relative;pointer-events:auto;touch-action:none}
+#stick{position:absolute;width:46px;height:46px;left:34px;top:34px;border-radius:50%;background:#d5c37b;border:2px solid #fff8}
+button{pointer-events:auto;border:1px solid #ffffff80;background:#17191cdd;color:white;padding:15px 17px;border-radius:4px;font-weight:bold;font-size:11px;letter-spacing:1px;touch-action:none}
+.mobile-actions{display:flex;gap:9px}
+@media(max-width:760px),(pointer:coarse){#mobile-controls{display:flex}#help{display:none}#hud{padding:14px}#status{max-width:110px;font-size:10px}#score{font-size:10px}#score b{font-size:17px}}
